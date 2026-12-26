@@ -1,0 +1,1 @@
+{ "name": "pathfinding-visualizer", "version": "1.0.0", "private": true, "description": "Grid pathfinding visualizer: BFS, DFS, Dijkstra, A*, greedy", "scripts": { "test": "node --test" }, "author": "Faijas Thacharakkal", "license": "MIT" }

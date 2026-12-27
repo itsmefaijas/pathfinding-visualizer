@@ -98,3 +98,8 @@ footer a{color:var(--blue);font-weight:600}
 #grid .wall{background:#0B1F33}#grid .weight{background:#f5d488}#grid .visit{background:#a9dcf7;transition:background .2s}#grid .path{background:#f1c40f}
 #grid .start{background:#27ae60}#grid .target{background:#e74c3c}
 .legend span{display:inline-block;width:.8rem;height:.8rem;border-radius:.2rem;margin:0 .3rem 0 .8rem;vertical-align:middle;border:1px solid rgba(127,127,127,.4)}
+
+/* v3 features */
+#grid div.via{background:#8e44ad;border-radius:50%}
+#grid div.visit2{background:#c7b8f5}
+#grid div.weight.visit2{background:#d9b9e8}

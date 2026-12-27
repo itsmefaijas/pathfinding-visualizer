@@ -18,12 +18,15 @@
 <section class="card">
   <div class="row">
     <label class="field">Algorithm<select id="algo"></select></label>
-    <label class="field">Draw<select id="tool"><option value="wall">Walls</option><option value="weight">Heavy cells (cost 5)</option><option value="erase">Eraser</option><option value="start">Move start</option><option value="target">Move target</option></select></label>
+    <label class="field">Draw<select id="tool"><option value="wall">Walls</option><option value="weight">Heavy cells (cost 5)</option><option value="erase">Eraser</option><option value="start">Move start</option><option value="target">Move target</option><option value="via">Place checkpoint</option></select></label>
+    <label class="field"><span><input id="diag" type="checkbox"> Diagonal moves</span></label>
+    <label class="field"><span><input id="live" type="checkbox" checked> Redraw the path while I edit</span></label>
     <label class="field">Speed<input id="speed" type="range" min="1" max="100" value="70"></label>
   </div>
-  <div class="row"><button class="primary" id="run" type="button">Find path</button><button id="clearPath" type="button">Clear search</button><button id="random" type="button">Random walls</button><button id="clear" type="button">Clear all</button><button id="compare" type="button">Compare all</button></div>
+  <div class="row"><button class="primary" id="run" type="button">Find path</button><button id="clearPath" type="button">Clear search</button><button id="random" type="button">Random walls</button><button id="maze" type="button">Maze</button><button id="rooms" type="button">Rooms</button><button id="mud" type="button">Add mud</button><button id="noVia" type="button" hidden>Remove checkpoint</button><button id="clear" type="button">Clear all</button><button id="compare" type="button">Compare all</button></div>
+  <div class="row"><button id="save" type="button">Save grid</button><button id="load" type="button">Load saved grid</button><button id="link" type="button">Copy link to this grid</button><button id="txt" type="button">Download as text</button><span class="note" id="saveMsg"></span></div>
   <div id="grid" aria-label="Grid"></div>
-  <p class="legend note"><span style="background:#27ae60"></span>start<span style="background:#e74c3c"></span>target<span style="background:#0B1F33"></span>wall<span style="background:#f5d488"></span>heavy<span style="background:#a9dcf7"></span>explored<span style="background:#f1c40f"></span>path</p>
+  <p class="legend note"><span style="background:#27ae60"></span>start<span style="background:#e74c3c"></span>target<span style="background:#0B1F33"></span>wall<span style="background:#f5d488"></span>heavy<span style="background:#a9dcf7"></span>explored<span style="background:#f1c40f"></span>path<span style="background:#8e44ad"></span>checkpoint<span style="background:#c7b8f5"></span>explored from the target</p>
   <p id="result" aria-live="polite"></p><p class="note" id="about"></p>
 </section>
 <section class="card" id="cmpBox" hidden><h2>Same grid, every algorithm</h2><table><thead><tr><th>Algorithm</th><th>Cells explored</th><th>Path steps</th><th>Path cost</th></tr></thead><tbody id="cmp"></tbody></table></section>
